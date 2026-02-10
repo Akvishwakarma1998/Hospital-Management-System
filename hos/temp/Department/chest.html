@@ -1,0 +1,116 @@
+{% load static %}
+{% include 'Navigation.html' %}
+{% include 'Base.html' %}
+<style>
+     h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        line-height: 180px;
+        font-family: 'Times New Roman', Times, serif;
+        background-image: url('https://www.farukmedicalcity.com/wp-content/uploads/2018/04/Chest-and-Respiratory-Diseases.jpg');
+      
+       }
+     p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+      }
+      #photo{
+        height:45%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h2,h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+    
+</style>
+<body>
+    <h1>CHEST & RESPIRATORY(LUNGS)</h1>
+    <p>At Heritage Hospital, our dedicated team of medical professionals
+         are headed by experienced and board-certified doctors to provide 
+         standard and ethical care to patients struggling with different lung and
+          respiratory problems. Meet our doctor leading the Chest and Respiratory
+           Medicine Department at Heritage Hospital:</p>
+<p>The Chest and Respiratory or Pulmonology Department at Heritage
+     Hospital is dedicated to providing affordable and exceptional
+      healthcare services to your health and respiratory health 
+      issues. Our Pulmonology Department comprises a skilled team of 
+      pulmonologists, nurses, and other medical staff to diagnose and
+       treat health issues from the root so every person can breathe
+        easily and live the gift of life the way they want. </p>
+        <p>As a leading lung hospital in Varanasi, Heritage Hospital
+        understands the criticality of the hour when a person is 
+    admitted with a breathing problem in an emergency, and that's
+    why we have a sophisticated critical care system and skilled
+ team to handle the medical emergency in a supervised and safe
+ way. Once you are at Heritage Hospital, you are in safe
+ hands as our board-certified pulmonologists, respiratory 
+therapists, nurses, and support staff are dedicated and available 24/7 to help you breathe easily. </p>   
+<p>Our doctors in the Pulmonology Department believe in treating
+     the root cause rather than treating and suppressing the symptoms.
+      To find an effective solution, our chest clinic in Varanasi has all the essential
+       medical equipment and diagnostic facilities available, like a PFT 
+       (pulmonary function test) lab, bronchoscopy suite, allergy testing facilities,
+        chest X-ray, CT Scan, 3 Tesla MRI, and emergency facilities to provide utmost
+         care to the patients with ease. Moreover, <b>our lung hospital in Varanasi</b> supports
+          polysomnography or sleep lab to conduct multiple sleep studies, which is highly
+           beneficial in diagnosing and treating obesity hypoventilation syndrome,
+            obstructive sleep apnoea, daytime sleepiness, or narcolepsy, and snoring
+             disorders and multiple others.
+<h2>Why is Heritage Hospital the Leading lung hospital in Varanasi?</h2>
+<p>As the best lung hospital in Varanasi, we understand the complications
+     associated with acute and chronic lung diseases, and our 
+     dedicated doctors ensure to diagnose the medical condition with accuracy
+      and precision to come up with an effective treatment plan. The following are
+       some reasons which make Heritage Hospital one of the recommended hospitals
+        for chest and respiratory medicine: </p>
+</p>
+    
+  <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+  <h3>Dr.Amit Kumar</h3>
+  <h4>(MBBS,MD(Chest And Respiratory))</h4>
+  <h4>Spacialization:Chest And Respiratory</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:10:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+   
+  <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+  <h3>Dr.Khusbhu Singh</h3>
+  <h4>(MBBS,MD(Chest And Respiratory))</h4>
+  <h4>Spacialization:Chest And Respiratory</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:1:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+</body>
+</html>
+{% include 'footer.html' %}

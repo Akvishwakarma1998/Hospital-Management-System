@@ -1,0 +1,94 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        line-height: 180px; 
+        background-image: url('');
+    }
+    h2{
+        font-family: 'Times New Roman', Times, serif;  
+    }
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+      }
+      #photo{
+        height:45%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5,h2{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+   
+</style>
+<body>
+    <h1>PHYSIOTHERAPY</h1>
+    <p>The key to proper recovery in any muscle or bone related injury is physiotherapy under
+         the guidance of trained operators. With state of the art machines and an experienced
+          and trained physiotherapy team, we are providing this highly important rehabilitation
+           and therapeutic service so that patients with muscle and bone problems can make a
+            full recovery. The importance of physiotherapy should not be ignored and patients
+             with niggling injuries as well patients who have undergone surgery
+              ( for the correction of muscle or bone related problems ) benefit greatly by
+               going though a well planned physiotherapy programme.
+               <h2>Common Conditions Requiring Physiotherapy</h2>
+               <p>Patient of Diabetes, Hypertension, Cardiac problems or Renal diseases who have to undergo any operation & may require Intensive care after operation</p>
+                      <p>Cryosurgery for Piles</p>
+                      <p>Trauma (Accident) / Medicolegal Gunshot, Stab Injury</p>
+                      <p>All operation of Abdomen open & Laparoscopic</p>
+
+
+         </p>
+  <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+  <h3>Dr.Sandeep Singh</h3>
+  <h4>Spacialization:Pyhsiotherapy</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:10:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+   
+  <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+  <h3>Dr.Vaishali </h3>
+  <h4>Spacialization:Pyhsiotherapy</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:1:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+         {% include 'footer.html' %}

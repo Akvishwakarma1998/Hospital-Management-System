@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+   
+    #v{
+        font-size: 20px;
+        color: blue;
+        font-family: 'Times New Roman', Times, serif;
+        text-decoration: none;
+    }
+    #F{
+        font-size: 20px;
+        margin-left: 150px;
+        color: green;
+        display: inline-block;
+        text-align:center;
+    }
+    #q{
+        color: blue;
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    #S{
+        margin-top: 250px;
+        font-size: 30px;
+        color: white;
+        background-color: green;
+        text-align: center;
+        border: 10px;
+    }
+    #D{
+        margin-top: 60px;
+        text-decoration: none;
+        margin-left: 520px;
+        font-size: 40px;
+        color: white;
+        background-color: green;
+        text-align: center;
+        border-radius: 10px;
+    }
+    #T{
+        margin-top: 6%;
+        text-decoration: none;
+        margin-left: 430px;
+        font-size: 40px;
+        color: white;
+        background-color: green;
+        text-align: center;
+        border-radius: 10px;
+    }
+     #A{
+        background-color: whitesmoke;
+        height: 220px;
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+        border: 2px solid white;
+        margin-top: 50px;  
+    }
+
+</style>
+<body>
+    <fieldset id="A">
+        <p id="q">Established in the year 1994, <br>  at Lanka
+            is the first <br> organised corporate multidisciplinary <br> 
+            super-speciality hospital of the region. <br> The Hospital from... </p>
+<span> 
+    <a id="v" href="{% url 'depart'%}">Department</a><br><br>
+    <a id="v" href="{% url 'Ambu'%}">Ambulance service</a><br><br>
+    <a id="v" href="{% url 'policy'%}">Policy</a>
+</span>
+<span>
+     <a id="v"href="{% url 'policy'%}">Online service</a><br><br>
+     <a id="v"href="{% url 'contact'%}">Contact Us</a>
+</span>
+<span>
+     <a id="v" href="tel:+7844975020">0542-2368888</a><br><br>
+     <a id="v" href="tel:+7844975020">7238844556</a><br><br>
+     <a id="v" href="mailto:Akvishwakarma@gmail.com">Akvishwakarma@gmail.com </a><br><br>
+     <a id="v" href="mailto:Akvishwakarma@gmail.com">Haritage123@gmail.com </a>
+</span>
+</fieldset>
+  
+</body>
+</html>

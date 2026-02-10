@@ -1,0 +1,38 @@
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+#photo{
+    width: 90%;
+    margin-left: 50px;
+}
+h1{
+    text-align: center;
+    margin-top: 120px;
+    background-color: green;
+    line-height: 70px;
+    text-transform:uppercase;
+    color: white;
+    border-radius: 10px;
+    font-family: 'Times New Roman', Times, serif;
+}
+/* a{
+    font-size: 30px;
+} */
+</style>
+{% block content %}
+{% load static %}
+<h1> Welcome To Hospital Management System</h1>
+<br>
+<br>
+<!-- <img src="{% static 'img/hosx.jpg.' %}" alt="photo" id="photo">
+<br>
+<br>
+<img src="{% static 'img/hos.jpg.' %}" alt="photo" id="photo">
+<br>
+<br> -->
+<img src="{% static 'img/Adi1.jpg' %}" alt="photo" id="photo">
+
+
+
+    {% endblock content %}
+    {% include 'footer.html' %}

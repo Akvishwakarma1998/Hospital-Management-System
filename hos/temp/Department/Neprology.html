@@ -1,0 +1,102 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        line-height: 180px;
+        background-image: url('https://www.medpace.com/wp-content/uploads/2017/01/Kidney-768x768.jpg'); 
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+        h5{
+            font-family: 'Times New Roman', Times, serif;
+        }    
+
+        
+</style>
+<body>
+    <h1>NEPHROLOGY (KIDNEY)</h1>
+    <p>The Nephrology Department at Heritage Hospital comprises highly skilled nephrologists who strive to work on disease reversal, stop the deterioration of kidneys, and make them function healthily. Guided by experienced nephrologists with over two decades of experience managing kidney disorders, our nephrology department has a strong support service
+         infrastructure with diagnostics, interdisciplinary clinical support,
+          and critical care provisions.
+        At Heritage Hospital, our doctors offer a wide range of diagnostic and
+         disease management services and are committed to working towards making
+          the patient comfortable throughout the process of treatment and improving 
+          their quality of life after. We provide holistic care and cater to a spectrum
+           of acute and chronic kidney diseases, including acute renal failure, pyelonephritis, chronic kidney damage, glomerulonephritis, polycystic kidney disease, and cardiovascular-kidney-metabolic (CKM) syndrome.
+        Our Nephrology Department can handle acute renal emergencies and chronic kidney 
+        conditions. With a focus on holistic care, our advanced German RO System modernizes
+         the dialysis setup and provides and meets the international standards of dialysis
+          therapy. Additionally, we support advanced therapies like HDF to enhance the quality
+           of life for end-stage renal disease (ESRD) patients and make kidney transplants achievable.
+        We feel proud to mention that our hospital collaborates with the state government
+         to run the largest free maintenance dialysis program across 26 districts in Uttar
+          Pradesh. Kidney dysfunction can have a significant impact on the overall body's 
+          equilibrium, and our sophisticated medical equipment and facilities assist our
+           doctors in performing the treatment with precision. 
+          </p>
+          <h2>Why is Heritage Hospital Regarded as the Best Kidney Hospital in Varanasi?</h2>
+<p>Heritage Hospital, one of the leading kidney hospitals in Varanasi, 
+    takes pride in providing world-class healthcare and medical facilities
+     under one roof to our patients. With a team of experienced nephrologists
+      and state-of-the-art facilities, we are committed to providing exceptional 
+      care for kidney-related conditions. The doctors, nurses, and medical staff 
+      at the Nephrology Department have years of experience and are committed to 
+      provide the highest standard of services to assist the patient in improving
+       the quality of life. Here are some reasons why Heritage Hospital is
+     regarded as <b>the best Nephrology Hospital in Varanasi:</b></p>
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.A.K</h3>
+    <h4>(MBBS,MS IMS BHU)</h4>
+    <h4>Spacialization:Nephrology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Saturday</h4>
+    <h5>Morning Time:10:00 Am to 12:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Madhu Tiwari</h3>
+    <h4>(MBBS,MS  BRD Gorakhpur)</h4>
+    <h4>Spacialization:Nephrology</h4>
+    <h4>Availability:</h4>
+    <h4>Thursday
+    Friday,Saturday</h4>
+    <h5>Morning Time:1:00 Am to 12:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}

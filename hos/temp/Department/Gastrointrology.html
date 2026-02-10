@@ -1,0 +1,112 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        line-height: 180px; 
+        background-image: url('https://th.bing.com/th/id/OIP.rOf-oYwlu60aZ6p9Vht-5AAAAA?rs=1&pid=ImgDetMain');
+    }
+    h2{
+        font-family: 'Times New Roman', Times, serif;  
+    }
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+      }
+      #photo{
+        height:45%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+   
+</style>
+<body>
+    <h1>GASTROINTROLOGY (LIVER&STOMACH)</h1>
+    <p>Whether you’re dealing with acute or chronic stomach issues, our team of 
+        doctors are here to guide you toward improved gastric health. With our 
+        team's extensive expertise and compassionate care, you can trust your gastric
+         health in their capable hands at <b>the best stomach hospital in Varanasi.</b> Meet 
+         our doctors handling and managing the Gastroenterology Department with 100% 
+         dedication and commitment  </p>
+
+<p>The Gastroenterology Department at Heritage Hospital supports advanced and 
+    high-tech medical equipment, diagnostic facilities, and a well-trained team
+     of doctors to diagnose and recommend the <b>best gastro treatment in Varanasi</b>
+      to alleviate the pain and discomfort associated with it. With a multi-decade
+       of experience in providing optimal and comprehensive care for a range
+        of gastrointestinal problems, our doctors easily detect the cause of
+         the symptoms using high-tech advanced diagnostic facilities. 
+
+</p>
+     
+     <p>Our advanced gastroenterology suite is the cornerstone of our department,
+         ensuring safe diagnosis and facilitating complex gastrointestinal interventions.
+          Led by a team of doctors, consultants, nurses, and other medical staff,
+           the team supervises all gastro procedures and liver treatment in Varanasi
+            within the Department. </p>
+         
+         <p>The Gastroenterology Department for liver treatment in Varanasi boasts a
+             well-built and fully-equipped endoscopy suite with advanced endoscopic 
+             instruments, including gastroscopes and colonoscopes, to perform minimally
+              invasive diagnostic and therapeutic procedures. Moreover, the Department 
+              has a gastrointestinal and liver intensive care unit centre backed by a
+               highly-trained emergency team with all the essential equipment to provide
+                urgent care to critical patients to monitor their health. </p>
+
+         </p>
+  <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+  <h3>Dr.Ajay Rai</h3>
+  <h4>(BDS,MD KGMU Lucknow)</h4>
+  <h4>Spacialization:Gastrointrology</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:10:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+   
+  <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+  <h3>Dr.Manali </h3>
+  <h4>(BDS,MD  BRD Gorakhpur)</h4>
+  <h4>Spacialization:Gastrointrology</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:1:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+         {% include 'footer.html' %}

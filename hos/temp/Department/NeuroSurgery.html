@@ -1,0 +1,93 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        line-height: 180px; 
+        font-family: 'Times New Roman', Times, serif;
+        background-image: url('https://th.bing.com/th/id/OIP.4UCpDZy8PGMXkVmt-HSq4QHaE8?w=252&h=180&c=7&r=0&o=5&dpr=1.5&pid=1.7');
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+
+        
+</style>
+<body>
+    <h1>NEURO SURGERY</h1>
+    <p>The Department of Cardiology at Heritage Hospital is an integrated healthcare center with
+         an experienced and skilled team of cardiologists, radiologists, and a medical team.
+         We collaborate to offer comprehensive and multidisciplinary care to patients diagnosed
+    with various health conditions and ailments. With a well-built infrastructure comprising
+ sophisticated diagnostic facilities and best-in-class medical equipment, our board-certified
+ doctors and medical staff assist the patients in providing the highest standard of
+  compassionate care with ethical practices. </p><br>
+  <p>Diagnosis of heart conditions is essential to prevent the situation from escalating
+      into a life-threatening situation. The doctors at Heritage Hospital, one of the
+    best heart care hospitals in Varanasi, provide a streamlined prognosis to manage the 
+    systems and treat the heart ailment from the root. We have all the high-class
+    facilities available to diagnose and provide effective treatment for a wide range
+    of heart diseases, including heart failure, arrhythmia, stroke, heart valve
+    complications, heart attack, deep vein thrombosis and pulmonary
+     embolism, and congenital heart disease. </p>
+
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.Ashish Vishwakarma</h3>
+    <h4>(MBBS,MS IMS BHU)</h4>
+    <h4>Spacialization:NeuroSurgery</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Neha</h3>
+    <h4>(MBBS,MS AIIMS Delhi)</h4>
+    <h4>Spacialization:Neurosurgery</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+
+    {% include 'footer.html' %}
+  

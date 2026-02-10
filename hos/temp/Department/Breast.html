@@ -1,0 +1,121 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        line-height: 180px; 
+        backdrop-filter: blur(5px);
+        background-image: url('https://hillcrestclaremore.com/sites/default/files/styles/portfolio_view/public/lung_screening.jpg?itok=1TJApKhA');
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5,h2{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+
+        
+</style>
+<body>
+    <h1>BREAST DISEASE</h1>
+    <p>Breast health is a vital component of overall well-being. Any kind of
+         problem-related to the breasts has to be tackled with appropriate 
+         medical expertise. Disorders related to the breasts differ in degree and 
+         intensity, as they affect different women in their lives at different stages. 
+         Examples of breast disorders are lumps, pains, cysts, infections, and tumours.
+          Some of the breast disorders are harmless and can be treated; however, in some
+           cases, they call for extreme caution and urgency in consulting a doctor. </p><br>
+  <p>At Heritage Hospital in Varanasi, our dedicated department provides specialized
+     treatment for a range of breast problems, from benign lumps to complex cases of 
+     breast cancer. Our goal is to offer high-quality care that prioritizes both 
+     effective treatment and patient comfort. </p>
+     <h2>Understanding Breast Problems and Their Causes</h2>
+     <p>Some breast changes are caused by normal physiological changes, which can include 
+        puberty, menstruation, pregnancy, or ageing. While most are harmless, a few 
+        changes could be symptoms of some medical conditions. Keeping an eye on any 
+        unusual symptoms is important in receiving timely care
+        Most of the issues related to breasts occur due to pain, lumps, infections,
+         or even discharge. These conditions may arise from changes in hormones, benign 
+         growths, or sometimes malignancies. Our team of experts provides every woman 
+         with the right diagnosis and customized treatment.</p>
+         <h2>Breast Pain</h2>
+         <p>Pain is quite common among women in one form or another. These are largely
+             due to hormone changes in the menstrual cycle. However, sometimes the 
+             causes may be infections or cystic and very rarely due to cancer. Once the 
+             cause of breast pain is known, a doctor may be able to lift unnecessary
+              anxiety by offering proper relief.</p>
+              <h2>Infections and Inflammations</h2>
+              <p>Infections cause tenderness and redness and may lead to an abscess.
+                 Bacteria often enter through cracks in the skin or ducts. Heritage H
+                 ospital specialists diagnose infections early to prevent complications.
+                  Generally, infections are treated with antibiotic therapy, but surgical
+                   drainage may be required in very severe cases.</p>
+         <p><b>Surgery:</b> Options include lumpectomy (removal of the lump) and mastectomy 
+            (removal of the breast tissue). Our surgical team prioritizes techniques
+             that balance the effective removal of cancer with minimal impact on 
+             appearance.</p>
+             <p><b>Radiation Therapy:</b> High-energy rays target cancer cells, especially after 
+                surgery, to minimize the risk of recurrence.</p>
+                <p><b>Chemotherapy:</b> Potent drugs are administered to shrink or kill cancer 
+                    cells. Heritage Hospital ensures close monitoring and personalized 
+                    plans to manage side effects.</p>
+     <p><b>Hormone Therapy:</b> This treatment blocks hormone effects on cancer cells, effective 
+        for cancers that test positive for hormone receptors.</p>
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.Kundan</h3>
+    <h4>(MBBS,MS, IMS BHU)</h4>
+    <h4>Spacialization:Breast Disease</h4>
+    <h4>Availability:</h4>
+    <h4>Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Rekha Jaisawal</h3>
+    <h4>(MBBS,MS, KGMU Lucknow)</h4>
+    <h4>Spacialization:Breast Disease</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    </h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}
+         
+  

@@ -1,0 +1,98 @@
+{% load static %}
+{% include 'Navigation.html' %}
+{% include 'Base.html' %}
+
+<style>
+     h1{
+        height: 200px;
+        margin-top: 60px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        line-height: 180px;
+        font-family: 'Times New Roman', Times, serif;
+        background-image: url('https://th.bing.com/th/id/OIP.YgAuTUZRG3YtjggeoPLupAHaE8?rs=1&pid=ImgDetMain');
+      
+       }
+     p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+      }
+      #photo{
+        height:45%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+    
+</style>
+<body>
+    <h1>DENTISTRY</h1>
+    <p>The Department of Dentistry at Heritage Hospital is well-equipped
+  with state-of-the-art equipment, world-class facilities, and a highly-trained 
+ medical team to assist patients in treating all types of dental problems. 
+ We stand as the best dental clinic in Varanasi, striving to offer our  patients excellent dental care, solutions, and treatment.
+Our Dentistry Department provides a personalized treatment plan by
+following all the national and international standards of hygiene 
+and infection control. From complex reconstruction surgeries to root
+canal treatment, we are committed to offering quality dental care with
+advanced and high-tech equipment and diagnostic facilities</p>
+<p>Our team at the Dental Department has access to sophisticated medical 
+equipment, like X-ray and imaging machines, dental examination rooms, 
+ treatment rooms, orthodontic and dental surgery suites, dental laboratories 
+and emergency dental care facilities to provide immediate care for dental 
+emergencies, like dental trauma or severe tooth pain.
+As a leading multidisciplinary super speciality hospital, <b>our best dentists in Varanasi</b>
+ collaborate with other doctors from different disciplines to provide comprehensive and
+ complete treatment. As a day-care hospital, our doctors specialize in performing root
+  canal treatment, apicectomy with RCT, complete and partial denture, and full-crown
+   ceramic procedures to maintain a healthy smile for our patients.</p>
+
+    
+  <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+  <h3>Dr.Ajay Kumar</h3>
+  <h4>(BDS,MD KGMU Lucknow)</h4>
+  <h4>Spacialization:Dentist</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:10:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+   
+  <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+  <h3>Dr.Nikita </h3>
+  <h4>(BDS,MD  BRD Gorakhpur)</h4>
+  <h4>Spacialization:Dentist</h4>
+  <h4>Availability:</h4>
+  <h4>Monday,Tuesday,Thursday<br>
+  Friday,Saturday</h4>
+  <h5>Morning Time:1:00 Am to 12:00 Pm</h5>
+  <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+  <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+</body>
+</html>
+{% include 'footer.html' %}

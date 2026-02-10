@@ -1,0 +1,106 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        line-height: 180px; 
+        backdrop-filter: blur(5px);
+        background-image: url('https://th.bing.com/th/id/OIP.8fjax-CQjVkm49i5KxfulQHaE8?rs=1&pid=ImgDetMain');
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+
+        
+</style>
+<body>
+    <h1>PLASTIC SURGERY AND BURN</h1>
+    <p>Our highly qualified plastic surgery doctors and medical team can treat various
+         conditions, from accidents and injuries to lingering reconstructive conditions.
+          As the best plastic surgery hospital in Varanasi, our Department is led by an 
+          experienced doctor to assist the patients with the best available treatment that
+           would suit their condition. Meet our doctor leading the team at our Plastic 
+           Surgery and Burn Department:</p>
+  <p>The Plastic Surgery and Burn Department provides the highest quality of medical services and
+     treatment to patients, whether they require reconstructive surgery, burn wound 
+     management, or cosmetic procedures. As the leading plastic surgery hospital in 
+     Varanasi, our multi-disciplinary team of healthcare professionals, including plastic
+      and burn consultants, nurses, anesthesiologists, therapists, and support staff,
+       collaborates to provide comprehensive care for patients with diverse needs to
+        restore the function, form, and quality of life. . </p>
+        <p><b>As the best plastic surgery hospital in Varanasi,</b> our doctors have
+             several years of experience in addressing a wide range of conditions,
+              including burn injuries, nerve injuries, deformities, Cleft Lip and Palate,
+               congenital Malformations, and facial and hand trauma. Our doctors specialize
+                in performing different surgeries using advanced technology and minimally 
+                invasive procedures to restore functionality and form, including 
+                rhinoplasty, facelifts, breast augmentation, reconstruction, 
+                micro-vascular, body contouring, and hand surgery. </p>
+<p><b>As a leading Plastic and Burn Surgery Hospital in Varanasi</b>, our doctors have 
+    several years of experience addressing various issues that may require reconstruction
+     surgery. Our hospital works on a patient-centred model, and our doctors conduct a 
+     comprehensive evaluation and recommend the best treatment option to treat the 
+     condition. Our doctors will provide all the information, like benefits, side effects,
+      risks, and alternative options so that the patient can participate in the 
+      decision-making process. Here are some conditions that we treat: </p>
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.Vishal Mishra</h3>
+    <h4>(MS,Mch(Plastic Surgery))</h4>
+    <h4>Spacialization:Plastic Surgery And Burn</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Nisha Ojha</h3>
+    <h4>(MS,Mch(Plastic Surgery))</h4>
+    <h4>Spacialization:Plastic Surgery And Burn</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}
+         
+  

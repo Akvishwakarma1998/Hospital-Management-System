@@ -1,0 +1,96 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        line-height: 180px; 
+        backdrop-filter: blur(5px);
+        background-image: url('https://www.globalsurgeryunit.org/wp-content/uploads/2021/09/Holder-Surgery-five.jpg');
+        
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+
+        
+</style>
+<body>
+    <h1>ANEASTHESIA</h1>
+    <p>Heritage Hospitals has 4 full-time senior Anaesthesiologists in the Department of
+         Anaesthesiology. Their working is supported by dedicated Technicians, Nurses and
+          Paramedics in the team.
+        Our all Consultant Anaesthesiologists are fully qualified, highly experienced,
+         professionally sound and  committed experts capable of conducting safe and 
+         successful anaesthesia in any type of surgery in all the age group of patients 
+         , covering from day one newborn to veterans of nineties and beyond . </p><br>
+  <p>Besides their responsibilities in OT, they also serve as Incharge of the  Critical 
+    Care Services and render expertise as Intensivist to play their pivotal role in the
+     management of seriously ill patients in our ICUs ( Intensive Care Units) through 
+     their constant vigil and timely life saving interventions.. </p><br>
+     <p>Our Department of Anaesthesiology forms an integral part of our health care
+         services. With the help of the best anaesthesiologists in Varanasi, we ensure
+          the effective management of pain and sedation in various surgeries and medical
+           interventions. We aim to provide anaesthesia care for patients, smooth surgical
+            experiences, and better recovery outcomes.</p>
+
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.Kundan</h3>
+    <h4>(MBBS,MD KGMU Lucknow)</h4>
+    <h4>Spacialization:Anesthesia</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Ruhi</h3>
+    <h4>(MBBS,MD KGMU Lucknow)</h4>
+    <h4>Spacialization:Anesthesia</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    </h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}
+         
+  

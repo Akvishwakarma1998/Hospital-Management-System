@@ -1,0 +1,25 @@
+<h1>COLLEGE DATA </h1>
+    <div>
+    <table>
+        <tr>
+         <th>NUMBER</th>
+         <th>SR_ID</th>
+         <th>NAME</th>
+         <th>USER_ID</th>
+         <th>PASS</th>
+         <th>PINCOAD</th>
+        </tr>
+        {% for st in stu %}
+        <tr>
+         <td>{{st.id}}</td>
+         <td> {{st.SR_ID}}</td>
+         <td>{{st.NAME}}</td>
+         <td>{{st.USER_ID}}</td>
+         <td>{{st.PASS}}</td>
+         <td>{{st.PINCOAD}}</td> 
+        </tr>
+        {%endfor%}
+         </table>
+        </div>
+</body>
+</html>

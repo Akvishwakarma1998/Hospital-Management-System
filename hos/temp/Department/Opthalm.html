@@ -1,0 +1,106 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        line-height: 180px; 
+        backdrop-filter: blur(5px);
+        background-image: url('https://th.bing.com/th/id/OIP.RMoVEzEY4_AvGuMhIETo7wHaEY?rs=1&pid=ImgDetMain');
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+            
+
+        
+</style>
+<body>
+    <h1>OPTHALMOLGY(EYE)</h1>
+    <p>The Department of Ophthalmology at Heritage Hospital comprises a team of skilled and
+         highly-trained ophthalmologists, pediatric ophthalmologists, nurses, technicians,
+          emergency eye care doctors, and assistants to provide high-standards and ethical
+           care to our patients. Meet our experienced and board-certified doctor who leads
+            the Ophthalmology Department: </p><br>
+  <p>The Department of Ophthalmology at Heritage Hospital has earned its distinction as
+     the best eye hospital in Varanasi, offering the highest quality eye care through
+      personalized treatment, advanced technology and equipment, and a multi-disciplinary 
+      approach. As a leading <b>ophthalmology hospital in Varanasi,</b> our Department has access
+       to sophisticated diagnostic facilities and medical equipment that assists our 
+       doctors in providing the best treatment to preserve, enhance, and monitor your eye health. </p>
+<p>The Department features high-tech facilities, including OCT
+     (Optical Coherence Tomography), perimetry, slit lamps, ophthalmoscopes, retinoscopes,
+      tonometers, laser technology for refractive surgeries like LASIK and glaucoma, 
+      corneal topography, and fundus camera. Moreover, our Department has state-of-the-art
+       surgical suites with specialized ophthalmic microscopes, phacoemulsification
+        machines, and other surgical instruments for eye surgeries and procedures like 
+        cataract surgery and vitrectomy</p><br>
+        <p>Recognized as the leadingb
+           <b> eye hospital in Varanasi</b>, our eye doctors have
+             multi-decade experience in addressing a wide spectrum of conditions impacting
+    vision, including cataracts, glaucoma, vision defects, eye infections and 
+    allergies. Our doctors perform essential eye surgeries and procedures using
+    high-tech surgical equipment, including glaucoma surgery, intravitreal
+injection, cataract and Phaikil IOL, and Ptosis surgery. Moreover, we have
+        24/7 emergency admission and consultancy services available where our
+        ophthalmologists can address acute eye injuries and urgent eyeconditions.</p>
+
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.D.K.Shrivastava</h3>
+    <h4>(MS,DNB(OPTHALMOLGY))</h4>
+    <h4>Spacialization:Opthalmology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Preeti Agrwal</h3>
+    <h4>(MS,DNB(OPTHALMOLGY))</h4>
+    <h4>Spacialization:Opthalmology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}
+         
+  

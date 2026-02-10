@@ -1,0 +1,98 @@
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 30px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        line-height: 180px; 
+        font-family: 'Times New Roman', Times, serif;
+       
+    }
+    #AQ{
+       margin-left: 10px;
+       margin-top: 40px;
+       font-size: 20px;
+       font-family: 'Times New Roman', Times, serif;
+    }
+    input{
+        font-size: 30px;
+        font-family: 'Times New Roman', Times, serif;
+    
+    }
+    h2{
+        height: 100px;
+        margin-top: 0px;
+        text-align: center;
+        background-color: green;
+        color: white;
+        line-height: 86px;
+        font-family: 'Times New Roman', Times, serif; 
+    }
+    #B{
+        border: 2px solid black;
+        height: 650px;
+        width: 600px;
+        margin-left: 320px;
+        border-radius: 10px;
+        /* backdrop-filter: blur(2px);
+        box-shadow: 10px 10px 12px 10px; */
+        
+    }
+    button{
+       
+        font-size: 30px;
+        margin-left: 200px;
+        border-radius: 10px;
+        background-color: green;
+        color: white;
+        font-family: 'Times New Roman', Times, serif;
+        
+    }
+ 
+</style>
+<body>
+    <h1>Emergency Services and Ambulance Booking</h1>
+    <p>At Heritage Hospitals, we have a two decades plus of experience in handling all
+         sorts of emergency cases with an unmatched level of success in Varanasi and the 
+         greater Purvanchal region. Our Emergency, trauma care and critical care ability 
+         has been fine tuned and honed ever since our inception and during these years the
+          hospital has also played a proactive role in providing it’s expertise in mass 
+          casualty events such as the Sankat Mochan Blasts of 2005 and the more recent
+           Nepal Earthquake, where a team from Heritage Hospitals, became the first
+         non- governmental aid team from India to carry out relief operations.
+         </p>
+         <p>The intensive care units at the hospital are supervised by our senior Intensivist 
+            Dr. K.N. Singh and our experienced team of resident medical officers ( RMO's), these
+             units are equipped with the neccesarry life suppport equipment and handle a wide 
+             range of medical, surgical and cardiac cases.</p>
+
+<hr>
+            
+             <fieldset id="B">
+                <h2>BOOKING AMBULANCE</h2>
+                <form action="" method="POST">
+                    <div id="AQ">
+                    {% csrf_token %}
+                    {{Ambu.as_p}}
+                    </select>
+                    <button>Submit</button>
+                </div>
+                </form>
+            </fieldset>
+</body>
+</html>
+{% include 'footer.html' %}

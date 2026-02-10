@@ -1,0 +1,97 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        color: white;
+        line-height: 180px;
+        font-family: 'Times New Roman', Times, serif;
+        /* background-image: url('https://www.lyfboat.com/wp-content/uploads/2019/11/Nephrectomy.jpg');  */
+        background-image: url('img/Aditya.jpg');
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+        h5{
+            font-family: 'Times New Roman', Times, serif;
+        }    
+
+        
+</style>
+<body>
+    <h1>UROLOGY</h1>
+    <p>At Heritage Hospital, our Urology Department takes pride in offering complete and precise diagnosis and treatment for patients with a diverse urogenital disorders. With an integrated approach that includes ultra-modern critical care, advanced diagnostics,
+         and multidisciplinary therapeutic support, our Urology Department has earned its
+          reputation as the <b>best urology hospital in Varanasi.</b>
+        Under the guidance of our highly qualified and experienced urologists, we are
+         dedicated to providing the highest quality care to our patients. The doctors
+          in our Department utilize surgical or invasive interventions to alleviate 
+          the problems with anatomical or structural disorders related to the urinary
+           system of the body</p>
+        <p>The multi-disciplinary approach is fundamental at Heritage Hospital, and our
+         urologists and nephrologists collaborate to provide an aligned treatment for 
+         various conditions affecting the kidneys and urinary tract. We provide a wide spectrum of diseases and diagnostic management services, and our NABL-certified testing laboratories provide accurate and precise results for proper diagnosis.
+        Aess to advanced diagnostic imaging facilities, including ultrasound, CT scans,
+         and MRI, we have specialized endoscopy, surgical suites, and well-equipped ICUs
+          to monitor critical conditions with highly-trained medical staff, making us one
+           of the best hospitals for urology treatment in Varanasi.</p>
+        <p>Our doctors have several years of experience in catering to a wide variety of 
+        urological conditions, including UTIs, urinary stones and bleeding, prostate health,
+         chyluria, and sexual disorders. Moreover, our Department performs 
+         different procedures, like PERMA Cath insertion, AV Fistula formation, 
+         and CAPD (Continuous Ambulatory Peritoneal Dialysis).
+        </p>
+
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.Abhishek Yadav</h3>
+    <h4>(MBBS,MS IMS BHU)</h4>
+    <h4>Spacialization:Urology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:10:00 Am to 12:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Jyoti Jaiswal</h3>
+    <h4>(MBBS,MS  BRD Gorakhpur)</h4>
+    <h4>Spacialization:Urology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:1:00 Am to 12:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 4:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}

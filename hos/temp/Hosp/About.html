@@ -1,0 +1,117 @@
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+
+
+
+{% block content %}
+<style>
+ 
+  .mydiv:hover{
+    box-shadow: 0 0 20px 0 rgba(0,0,0,0.6);
+    transform: translateX(20px);
+  }
+  #photo{
+        height:500px;
+        width:50%;
+        float:left;
+        border-radius:10%;
+        margin-top: 25px;
+        margin-left: 20px;
+        }
+        #E{
+            text-align: center;
+            margin-top: 50px;
+            font-size: 25px;
+            color: navy;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        #t{
+            text-align: center;
+            margin-top: 140px;
+            font-size: 25px;
+            color: navy;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        #tt{
+            text-align: center;
+            margin-top: 290px;
+            font-size: 25px;
+            color: navy;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        #img{
+          height:500px;
+          width:50%;
+          float:right;
+          border-radius:10%;
+          margin-top: 35px;
+        
+        }
+        #image{
+          height:500px;
+          width:50%;
+          float:left;
+          border-radius:10%;
+          margin-top: 140px;
+        }
+        h1{
+          margin-top: 100px;
+          text-align: center;
+          font-family: 'Times New Roman', Times, serif;
+        }
+</style>
+
+<h1 >About us</h1>
+
+{% load static %}
+ 
+<img src="{% static 'img/hosx.jpg' %}" alt="photo" id="photo">
+<p id="E">The Hospital has a robust presence across the healthcare ecosystem.
+   From routine wellness and preventive healthcare to innovate life- saving 
+   treatments and diagnostic services. Heritage hospital has touched millions
+    lives from over entire North Bengal, offering the best clinical outcomes.
+  Patients can avail services of highly skilled team of Clinicians and well- 
+  trained staff with cutting- edge technology, in a caring and safe environment.
+   The centre provides a comprehensive treatment approach across multiple specialities. 
+   They are pioneers in the city and the country for various clinical programs; their
+    accomplishments make them one of the leading..</p>
+    <img src="{% static 'img/hos.jpg' %}" alt="photo" id="img">
+    <p id="t">A hospital bed or hospital cot is a bed specially designed for hospitalized 
+      patients or others in need of some form of health care. These beds have special
+       features both for the comfort and well-being of the patient and for the convenience
+       of health care workers. Common features include adjustable height for the entire
+        bed, the head, and the feet, adjustable side rails, and electronic buttons to
+         operate both the bed and other nearby electronic devices.</p>
+         <img src="{% static 'img/hospital.jpg' %}" alt="photo" id="image">
+   
+         <p id="tt">A hospital bed or hospital cot is a bed specially designed for hospitalized 
+          patients or others in need of some form of health care. These beds have special
+           features both for the comfort and well-being of the patient and for the convenience
+           of health care workers. Common features include adjustable height for the entire
+            bed, the head, and the feet, adjustable side rails, and electronic buttons to
+             operate both the bed and other nearby electronic devices.</p><br><br><hr>
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+         {% endblock content %}
+{% include 'footer.html' %}

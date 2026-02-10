@@ -1,0 +1,49 @@
+{% include 'Navigation.html' %}
+{% include 'Base.html' %}
+{% block content %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    a{
+        font-size: 23px;
+        text-decoration: none;
+        color: black;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    #A{
+        border: 2px solid black;
+        height:180px;
+        display:flex;
+        flex-direction:row;
+        justify-content:space-between;
+        align-items:center;
+        border-radius: 10px;
+    }
+   
+</style>
+<body>
+    <br><br>
+    <fieldset id="A">
+ <span> 
+    <a  href="{% url 'Ambu'%}">Emergancy service and Ambulance booking</a><br><br>
+    <a  href="{% url 'Blood'%}">Blood Bank</a><br><br>
+    <a href="{% url 'Blog'%}">Blog</a><br><br>
+ </span>
+    <span>
+       <a href="{% url 'Food'%}">Food And Beverage service</a><br><br>
+       <a href="{% url 'Insu'%}">Insurance</a><br><br>
+       <a href="{% url 'Daycare'%}">Daycare service</a><br><br>  
+    </span>
+  <span>
+    <a href="{% url 'den'%}">Report</a><br><br>
+    <a href="{% url 'den'%}">Inpatient Facility</a><br><br>
+  </span>
+</fieldset>
+</body>
+</html>
+{% endblock content %}

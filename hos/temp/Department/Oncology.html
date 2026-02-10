@@ -1,0 +1,117 @@
+{% load static %}
+{% include 'Base.html' %}
+{% include 'Navigation.html' %}
+<style>
+    p{
+        font-size: 25px;
+        font-family: 'Times New Roman', Times, serif;
+    }
+    h1{
+        height: 200px;
+        margin-top: 120px;
+        text-align: center;
+        background-color: grey;
+        font-family: 'Times New Roman', Times, serif;
+        color: white;
+        line-height: 180px; 
+        backdrop-filter: blur(5px);
+        background-image: url('https://th.bing.com/th/id/OIP.ZmIEQmDHjXSSmiKe8sHt3QHaDt?w=303&h=175&c=7&r=0&o=5&dpr=1.5&pid=1.7');
+        
+    }
+    #photo{
+        height:100%;
+        width:22%;
+        float:left;
+        border-radius:80%;
+        border: 10px solid white;
+        margin-top: 0px;
+        }
+        h4{
+            color: green;
+            font-family: 'Times New Roman', Times, serif;
+        }
+        h3{
+            margin-top: 0px;
+            font-family: 'Times New Roman', Times, serif;
+        }
+       #AX{
+        font-size: 25px;
+        border: 2px solid green;
+        background-color: green;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        font-family: 'Times New Roman', Times, serif;
+       }
+       h2,h5{
+        font-family: 'Times New Roman', Times, serif;
+       }
+         
+
+        
+</style>
+<body>
+    <h1>SURGICAL ONCOLOGY</h1>
+    <p>Our team of highly skilled surgical oncologists offers comprehensive 
+        <b>cancer treatment in Varanasi</b>
+         to provide patient-centred care. We realize that every 
+         patient is unique, and every diagnosis requires a strategically aligned 
+         treatment which aims to treat all the conditions and symptoms to live a better 
+         life. With our multi-disciplinary model, we collaborate with doctors in other
+          disciplines, all under one roof, to give your best-in-class treatment. Meet
+           our experienced doctor who guides and assists the operations in the Surgical 
+           Oncology Department: </p><br>
+  <h2>Chemotherapy</h2>
+  <p>Chemotherapy is one of the most common treatments for cancer. It involves 
+    using drugs to kill rapidly dividing cancer cells. At Heritage Hospital, we 
+    provide targeted chemotherapy treatments that focus on destroying cancer cells
+     while minimizing damage to healthy tissues. We customize chemotherapy plans 
+     based on the type of cancer, its stage, and the patient’s overall health.</p>
+     <h2>Radiation Therapy</h2>
+     <p>Radiation therapy uses high-energy rays to kill cancer cells. 
+        It is generally administered along with surgery or chemotherapy
+        . Our radiation oncology department at Heritage Hospital uses 
+        state-of-the-art machines that deliver the exact required amount of
+         radiation to the target tissues carrying cancer. This avoids damage 
+         to the cells and controls the disease.
+         <h2>Immunotherapy</h2>
+         <p>Immunotherapy uses the body's immune system to fight cancer.
+             It can be the best treatment option for cancers like melanoma 
+             or lung cancer. Our oncologists review each patient's case to
+              determine suitability for immunotherapy.</p>
+              <h2>Targeted Therapy</h2>
+              <p>Targeted therapies are drugs that specifically target cancer
+                 cells by targeting specific molecules involved in their growth.
+                  These can be very effective for a few types of cancer, like 
+                  HER2-positive breast cancer or specific forms of leukaemia.
+                   Our specialists ensure that the patient receives the appropriate
+                    therapy based on his or her unique genetic makeup and tumour 
+                    characteristics.</p>
+
+     </p>
+
+     
+     <img src="{% static 'img/doctor.jpg' %}" alt="love" id="photo">
+     <h3>Dr.Niraj Singh</h3>
+    <h4>(MBBS,MS IMS BHU)</h4>
+    <h4>Spacialization:Surgical Oncology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a><br><br>
+     
+     <img src="{% static 'img/R.png' %}" alt="love" id="photo">
+     <h3>Dr.Sandhya</h3>
+    <h4>(MBBS,MS KGMU Lucknow)</h4>
+    <h4>Spacialization: Surgical Oncology</h4>
+    <h4>Availability:</h4>
+    <h4>Monday,Tuesday,Thursday<br>
+    Friday,Saturday</h4>
+    <h5>Morning Time:9:00 Am to 1:00 Pm</h5>
+    <h5>Evening Time:2:00 Pm to 5:00 Pm</h5>
+    <a id="AX" href="{% url 'Appo' %}"> Book Appointment</a>
+    {% include 'footer.html' %}
+         
+  

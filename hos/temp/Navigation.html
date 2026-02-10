@@ -1,0 +1,88 @@
+{% load static %}
+<style>
+  li{
+    font-size: 23px;
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: 10px;
+    text-decoration: none;
+  }
+  .navbar-brand{
+    font-size: 30px;
+    
+  }
+  .navbar{
+    height: 90px;
+    color: grey;
+    border: 2px solid white;
+    border-radius: 10px;
+    box-shadow: 10px 10px 12px 10px;
+    text-decoration: none;
+    border: 1px solid black;
+    top: 0;
+    position: fixed;
+    width: 1255px;
+    background-color: white;
+  }
+  a{
+    color: black;
+    font-family: 'Times New Roman', Times, serif;
+    margin-left: 15px;
+    text-decoration: none;
+    margin-top: 5px;
+  }
+  a:hover{
+    color: green;
+    text-decoration: none;
+  }
+  nav .active a{
+    background-color: green;
+    color: white;
+    border-radius: 20px;
+    border: 6px solid green;
+  }
+  #Adi{
+    margin-left: 30px;
+    width: 7%;
+    float: left;
+  }
+</style>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <img src="{% static 'img/Adi2.jpg' %}" alt="photo" id="Adi">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav ml-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <li class="{% if request.path == '/' %}active{% endif %}"><a  href="{% url 'home' %}">Home</a>
+          </li>
+        </li>
+          
+        
+           <li class="{% if request.path == '/about/' %}active{% endif %}"><a href="{% url 'about' %}">About</a>
+          </li>
+
+          
+            <li class="{% if request.path == '/app/' %}active{% endif %}"><a href="{% url 'Appo' %}">Appointment</a>
+          </li>
+
+        
+            <li class="{% if request.path == '/depa/' %}active{% endif %}"><a href="{% url 'depart' %}">Department</a>
+          </li>
+
+          
+            <li class="{% if request.path == '/ser/' %}active{% endif %}"><a href="{% url 'Service' %}">Service</a>
+          </li>
+          
+        
+            <li class="{% if request.path == '/contact/' %}active{% endif %}"><a href="{% url 'contact' %}">Contact Us</a>
+          </li>
+        
+         
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
